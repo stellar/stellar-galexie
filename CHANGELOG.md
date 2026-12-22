@@ -3,6 +3,11 @@
 All notable changes to this project will be documented in this
 file. This project adheres to [Semantic Versioning](http://semver.org/).
 
+## Unreleased
+
+### Updates
+- Bumped `golang.org/x/net` to v0.64.0 and `golang.org/x/crypto` to v0.60.0, and set the Go toolchain to 1.26.12, to fix vulnerabilities that govulncheck reports ([#116](https://github.com/stellar/stellar-galexie/pull/116)).
+
 ## [v30.0.1]
 
 ### Updates
